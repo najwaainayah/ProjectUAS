@@ -129,7 +129,7 @@ uas-pemrograman-bergerak/
 Aplikasi To Do Ceria dikembangkan sebagai proyek Ujian Akhir Semester (UAS) mata kuliah Pemrograman Bergerak, Program Studi Sistem Informasi, Fakultas Ilmu Komputer, Universitas Sriwijaya.
 
 **Repository:**  
-https://github.com/auliavndr/uas-pemrograman-bergerak
+https://github.com/najwaainayah/ProjectUAS
 
 ## 📌 Catatan
 
